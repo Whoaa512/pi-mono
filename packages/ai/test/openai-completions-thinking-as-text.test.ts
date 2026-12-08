@@ -52,6 +52,7 @@ const compat = {
 	sessionAffinityFormat: "openai",
 	supportsLongCacheRetention: true,
 	disableAnthropicCacheControl: false,
+	supportsTemperature: true,
 } satisfies Omit<
 	Required<OpenAICompletionsCompat>,
 	"cacheControlFormat" | "promptCacheKeyMode" | "thinkingTokenBudgetField" | "vllmPriority"
